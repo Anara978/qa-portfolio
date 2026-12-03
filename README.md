@@ -28,6 +28,10 @@ Training and project-based QA work with documented evidence. Projects include re
 - Positive and negative login, shopping cart verification, five locator strategies and two introductory exercises.
 - **5 pytest executions passed; 0 failed** on Chromium (November 25, 2026, original coursework run).
 
+### 5. The Internet & DemoQA — Python & Playwright UI Automation
+- [Project source and run instructions](playwright-python-ui/README.md).
+- Eight functional UI scenarios; original coursework passed locally on December 2, 2026 (author-reported). Curated revision pending rerun.
+
 ## Skills & Tools
 
 - **Manual QA:** functional and responsive UI testing, writing and executing test cases, documenting defects, Jira coursework.
