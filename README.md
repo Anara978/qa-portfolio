@@ -1,5 +1,7 @@
 # Software QA Portfolio
 
+[![Playwright UI Tests](https://github.com/Anara978/qa-portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/Anara978/qa-portfolio/actions/workflows/playwright.yml)
+
 **Anara Ashmukhanbetova**  
 **Manual Testing | REST API Testing | Postman Test Automation | SQL**
 
