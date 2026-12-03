@@ -3,7 +3,7 @@
 [![Playwright UI Tests](https://github.com/Anara978/qa-portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/Anara978/qa-portfolio/actions/workflows/playwright.yml)
 
 **Anara Ashmukhanbetova**  
-**Manual Testing | REST API Testing | Postman Test Automation | SQL**
+**Manual Testing | REST API Testing | Postman Test Automation | SQL | Python | Playwright | Pytest | GitHub Actions**
 
 Training and project-based QA work with documented evidence. Projects include reproducible manual tests, defect investigations, and automated REST API checks in Postman.
 
