@@ -5,7 +5,7 @@
 **Anara Ashmukhanbetova**  
 **Manual Testing | REST API Testing | Postman Test Automation | SQL | Python | Playwright | Pytest | GitHub Actions**
 
-Training and project-based QA work with documented evidence. Projects include reproducible manual tests, defect investigations, and automated REST API checks in Postman.
+Hands-on QA projects covering manual testing, REST API testing, and UI test automation with Python, Playwright, and Pytest. Projects include documented test cases, defect investigations, automated test execution through GitHub Actions, and HTML test reporting.
 
 ## Featured Work
 
